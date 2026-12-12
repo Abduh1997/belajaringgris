@@ -1,0 +1,9 @@
+PANDUAN PINDAH KE AKUN GITHUB BARU
+1. Buat repo baru di akun GitHub baru (misal nama: belajar-kata), Public.
+2. Upload SEMUA isi folder ini ke repo (Add file > Upload files). Folder audio besar (+-32 MB):
+   kalau gagal sekaligus, upload per folder (audio/en dulu, lalu audio/id, dst).
+3. WAJIB edit js/flashcard.js baris 37:
+   gh/USERNAME_BARU/NAMA_REPO_BARU@main/audio  -> ganti dengan username & nama repo baru kamu.
+4. Aktifkan GitHub Pages: Settings > Pages > Branch main > Save.
+5. Kata baru (sekitar 154 kata) belum punya file audio. Jalankan generate_audio.py di komputer
+   (script akan membuat audio yang kurang), lalu upload isi folder audio yang baru.
