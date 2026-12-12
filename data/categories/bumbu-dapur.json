@@ -1,0 +1,99 @@
+{
+  "id": "bumbu-dapur",
+  "nama": "Bumbu Dapur",
+  "iconEmoji": "🧂",
+  "warnaTema": "#FB8C00",
+  "urutan": 42,
+  "kata": [
+    {
+      "en": "Salt",
+      "id": "Garam",
+      "emoji": "🧂"
+    },
+    {
+      "en": "Sugar",
+      "id": "Gula",
+      "emoji": "🍯"
+    },
+    {
+      "en": "Pepper",
+      "id": "Merica",
+      "emoji": "🌶️"
+    },
+    {
+      "en": "Ginger",
+      "id": "Jahe",
+      "emoji": "🫚"
+    },
+    {
+      "en": "Cinnamon",
+      "id": "Kayu Manis",
+      "emoji": "🪵"
+    },
+    {
+      "en": "Clove",
+      "id": "Cengkeh",
+      "emoji": "🌸"
+    },
+    {
+      "en": "Coriander",
+      "id": "Ketumbar",
+      "emoji": "🌿"
+    },
+    {
+      "en": "Cooking Oil",
+      "id": "Minyak Goreng",
+      "emoji": "🛢️"
+    },
+    {
+      "en": "Turmeric",
+      "id": "Kunyit",
+      "emoji": "🟡"
+    },
+    {
+      "en": "Nutmeg",
+      "id": "Pala",
+      "emoji": "🌰"
+    },
+    {
+      "en": "Cardamom",
+      "id": "Kapulaga",
+      "emoji": "🌿"
+    },
+    {
+      "en": "Basil",
+      "id": "Kemangi",
+      "emoji": "🌿"
+    },
+    {
+      "en": "Oregano",
+      "id": "Oregano",
+      "emoji": "🌿"
+    },
+    {
+      "en": "Mint",
+      "id": "Daun Mint",
+      "emoji": "🌿"
+    },
+    {
+      "en": "Bay Leaf",
+      "id": "Daun Salam",
+      "emoji": "🍃"
+    },
+    {
+      "en": "Chili Powder",
+      "id": "Bubuk Cabai",
+      "emoji": "🌶️"
+    },
+    {
+      "en": "Star Anise",
+      "id": "Bunga Lawang",
+      "emoji": "⭐"
+    },
+    {
+      "en": "Vanilla",
+      "id": "Vanili",
+      "emoji": "🌿"
+    }
+  ]
+}

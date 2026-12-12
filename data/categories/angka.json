@@ -1,0 +1,154 @@
+{
+  "id": "angka",
+  "nama": "Angka",
+  "iconEmoji": "🔢",
+  "warnaTema": "#FFC93C",
+  "urutan": 5,
+  "kata": [
+    {
+      "en": "Zero",
+      "id": "Nol",
+      "emoji": "0️⃣"
+    },
+    {
+      "en": "One",
+      "id": "Satu",
+      "emoji": "1️⃣"
+    },
+    {
+      "en": "Two",
+      "id": "Dua",
+      "emoji": "2️⃣"
+    },
+    {
+      "en": "Three",
+      "id": "Tiga",
+      "emoji": "3️⃣"
+    },
+    {
+      "en": "Four",
+      "id": "Empat",
+      "emoji": "4️⃣"
+    },
+    {
+      "en": "Five",
+      "id": "Lima",
+      "emoji": "5️⃣"
+    },
+    {
+      "en": "Six",
+      "id": "Enam",
+      "emoji": "6️⃣"
+    },
+    {
+      "en": "Seven",
+      "id": "Tujuh",
+      "emoji": "7️⃣"
+    },
+    {
+      "en": "Eight",
+      "id": "Delapan",
+      "emoji": "8️⃣"
+    },
+    {
+      "en": "Nine",
+      "id": "Sembilan",
+      "emoji": "9️⃣"
+    },
+    {
+      "en": "Ten",
+      "id": "Sepuluh",
+      "emoji": "🔟"
+    },
+    {
+      "en": "Eleven",
+      "id": "Sebelas",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Twelve",
+      "id": "Dua Belas",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Thirteen",
+      "id": "Tiga Belas",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Fourteen",
+      "id": "Empat Belas",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Fifteen",
+      "id": "Lima Belas",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Sixteen",
+      "id": "Enam Belas",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Seventeen",
+      "id": "Tujuh Belas",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Eighteen",
+      "id": "Delapan Belas",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Nineteen",
+      "id": "Sembilan Belas",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Twenty",
+      "id": "Dua Puluh",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Thirty",
+      "id": "Tiga Puluh",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Forty",
+      "id": "Empat Puluh",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Fifty",
+      "id": "Lima Puluh",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Sixty",
+      "id": "Enam Puluh",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Seventy",
+      "id": "Tujuh Puluh",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Eighty",
+      "id": "Delapan Puluh",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Ninety",
+      "id": "Sembilan Puluh",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Hundred",
+      "id": "Seratus",
+      "emoji": "💯"
+    }
+  ]
+}
