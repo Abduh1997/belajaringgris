@@ -1,0 +1,124 @@
+{
+  "id": "burung",
+  "nama": "Burung",
+  "iconEmoji": "🦜",
+  "warnaTema": "#2EC4B6",
+  "urutan": 22,
+  "kata": [
+    {
+      "en": "Eagle",
+      "id": "Elang",
+      "emoji": "🦅"
+    },
+    {
+      "en": "Parrot",
+      "id": "Beo",
+      "emoji": "🦜"
+    },
+    {
+      "en": "Peacock",
+      "id": "Merak",
+      "emoji": "🦚"
+    },
+    {
+      "en": "Flamingo",
+      "id": "Flamingo",
+      "emoji": "🦩"
+    },
+    {
+      "en": "Swan",
+      "id": "Angsa",
+      "emoji": "🦢"
+    },
+    {
+      "en": "Dove",
+      "id": "Merpati",
+      "emoji": "🕊️"
+    },
+    {
+      "en": "Turkey",
+      "id": "Kalkun",
+      "emoji": "🦃"
+    },
+    {
+      "en": "Rooster",
+      "id": "Ayam Jantan",
+      "emoji": "🐓"
+    },
+    {
+      "en": "Sparrow",
+      "id": "Burung Pipit",
+      "emoji": "🐦"
+    },
+    {
+      "en": "Crow",
+      "id": "Burung Gagak",
+      "emoji": "🐦"
+    },
+    {
+      "en": "Chick",
+      "id": "Anak Ayam",
+      "emoji": "🐤"
+    },
+    {
+      "en": "Woodpecker",
+      "id": "Burung Pelatuk",
+      "emoji": "🐦"
+    },
+    {
+      "en": "Hummingbird",
+      "id": "Burung Kolibri",
+      "emoji": "🐦"
+    },
+    {
+      "en": "Toucan",
+      "id": "Burung Toucan",
+      "emoji": "🦜"
+    },
+    {
+      "en": "Falcon",
+      "id": "Elang Alap",
+      "emoji": "🦅"
+    },
+    {
+      "en": "Hawk",
+      "id": "Elang Rajawali",
+      "emoji": "🦅"
+    },
+    {
+      "en": "Vulture",
+      "id": "Burung Bangkai",
+      "emoji": "🦅"
+    },
+    {
+      "en": "Pigeon",
+      "id": "Burung Dara",
+      "emoji": "🐦"
+    },
+    {
+      "en": "Seagull",
+      "id": "Camar",
+      "emoji": "🐦"
+    },
+    {
+      "en": "Kingfisher",
+      "id": "Raja Udang",
+      "emoji": "🐦"
+    },
+    {
+      "en": "Robin",
+      "id": "Burung Robin",
+      "emoji": "🐦"
+    },
+    {
+      "en": "Canary",
+      "id": "Kenari",
+      "emoji": "🐦"
+    },
+    {
+      "en": "Stork",
+      "id": "Burung Bangau",
+      "emoji": "🦩"
+    }
+  ]
+}

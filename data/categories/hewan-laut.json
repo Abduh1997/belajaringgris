@@ -1,0 +1,164 @@
+{
+  "id": "hewan-laut",
+  "nama": "Hewan Laut",
+  "iconEmoji": "🐠",
+  "warnaTema": "#0FA3A3",
+  "urutan": 4,
+  "kata": [
+    {
+      "en": "Fish",
+      "id": "Ikan",
+      "emoji": "🐟"
+    },
+    {
+      "en": "Shark",
+      "id": "Hiu",
+      "emoji": "🦈"
+    },
+    {
+      "en": "Octopus",
+      "id": "Gurita",
+      "emoji": "🐙"
+    },
+    {
+      "en": "Crab",
+      "id": "Kepiting",
+      "emoji": "🦀"
+    },
+    {
+      "en": "Dolphin",
+      "id": "Lumba-lumba",
+      "emoji": "🐬"
+    },
+    {
+      "en": "Whale",
+      "id": "Paus",
+      "emoji": "🐳"
+    },
+    {
+      "en": "Turtle",
+      "id": "Kura-kura Laut",
+      "emoji": "🐢"
+    },
+    {
+      "en": "Starfish",
+      "id": "Bintang Laut",
+      "emoji": "⭐"
+    },
+    {
+      "en": "Jellyfish",
+      "id": "Ubur-ubur",
+      "emoji": "🪼"
+    },
+    {
+      "en": "Seahorse",
+      "id": "Kuda Laut",
+      "emoji": "🐴"
+    },
+    {
+      "en": "Squid",
+      "id": "Cumi-cumi",
+      "emoji": "🦑"
+    },
+    {
+      "en": "Lobster",
+      "id": "Lobster",
+      "emoji": "🦞"
+    },
+    {
+      "en": "Shrimp",
+      "id": "Udang",
+      "emoji": "🦐"
+    },
+    {
+      "en": "Seal",
+      "id": "Anjing Laut",
+      "emoji": "🦭"
+    },
+    {
+      "en": "Otter",
+      "id": "Berang-berang",
+      "emoji": "🦦"
+    },
+    {
+      "en": "Blowfish",
+      "id": "Ikan Buntal",
+      "emoji": "🐡"
+    },
+    {
+      "en": "Tropical Fish",
+      "id": "Ikan Hias",
+      "emoji": "🐠"
+    },
+    {
+      "en": "Clam",
+      "id": "Kerang",
+      "emoji": "🐚"
+    },
+    {
+      "en": "Coral",
+      "id": "Karang",
+      "emoji": "🪸"
+    },
+    {
+      "en": "Swordfish",
+      "id": "Ikan Todak",
+      "emoji": "🐟"
+    },
+    {
+      "en": "Manta Ray",
+      "id": "Ikan Pari Manta",
+      "emoji": "🐠"
+    },
+    {
+      "en": "Stingray",
+      "id": "Ikan Pari",
+      "emoji": "🐠"
+    },
+    {
+      "en": "Anemone",
+      "id": "Anemon Laut",
+      "emoji": "🪸"
+    },
+    {
+      "en": "Sea Urchin",
+      "id": "Bulu Babi",
+      "emoji": "🪸"
+    },
+    {
+      "en": "Sea Sponge",
+      "id": "Spons Laut",
+      "emoji": "🧽"
+    },
+    {
+      "en": "Sea Lion",
+      "id": "Singa Laut",
+      "emoji": "🦭"
+    },
+    {
+      "en": "Manatee",
+      "id": "Duyung",
+      "emoji": "🐋"
+    },
+    {
+      "en": "Barracuda",
+      "id": "Ikan Barakuda",
+      "emoji": "🐟"
+    },
+    {
+      "en": "Tuna",
+      "id": "Ikan Tuna",
+      "emoji": "🐟"
+    },
+    {
+      "en": "Salmon",
+      "id": "Ikan Salmon",
+      "emoji": "🐟"
+    },
+    {
+      "en": "Sailfish",
+      "id": "Ikan Layar",
+      "emoji": "🐟"
+    }
+  ]
+}
