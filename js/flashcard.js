@@ -33,8 +33,8 @@
   let audioEnAktif = null;
 
   // ==== Voice over dari file audio hasil Piper TTS (bukan API browser) ====
-  // WAJIB GANTI: tulis USERNAME dan NAMA_REPO akun GitHub BARU kamu di URL di bawah.
-  const BASE_URL_AUDIO = 'https://cdn.jsdelivr.net/gh/USERNAME_BARU/NAMA_REPO_BARU@main/audio';
+  // GANTI USERNAME/NAMA_REPO sesuai repo GitHub kamu sebelum dipakai.
+  const BASE_URL_AUDIO = 'https://cdn.jsdelivr.net/gh/English12345/123@main/audio';
 
   function slugKata(teks) {
     return teks.toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
