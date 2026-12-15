@@ -94,6 +94,13 @@
       "en": "Tilapia",
       "id": "Ikan Nila",
       "emoji": "🐟"
+    },
+    {
+      "en": "Turtle",
+      "id": "Kura-kura Air",
+      "emoji": "🐢",
+      "gambar": "",
+      "audio": ""
     }
   ]
 }

@@ -5,13 +5,94 @@
   "warnaTema": "#00ACC1",
   "urutan": 40,
   "kata": [
-    { "en": "Beach Ball", "id": "Bola Pantai", "emoji": "🏐" },
-    { "en": "Swimsuit", "id": "Baju Renang", "emoji": "🩱" },
-    { "en": "Beach Umbrella", "id": "Payung Pantai", "emoji": "⛱️" },
-    { "en": "Flip Flops", "id": "Sandal Jepit", "emoji": "🩴" },
-    { "en": "Snorkel", "id": "Snorkel", "emoji": "🤿" },
-    { "en": "Sunscreen", "id": "Tabir Surya", "emoji": "🧴" },
-    { "en": "Surfboard", "id": "Papan Selancar", "emoji": "🏄" },
-    { "en": "Sandcastle", "id": "Istana Pasir", "emoji": "🏰" }
+    {
+      "en": "Beach Ball",
+      "id": "Bola Pantai",
+      "emoji": "🏐"
+    },
+    {
+      "en": "Swimsuit",
+      "id": "Baju Renang",
+      "emoji": "🩱"
+    },
+    {
+      "en": "Beach Umbrella",
+      "id": "Payung Pantai",
+      "emoji": "⛱️"
+    },
+    {
+      "en": "Flip Flops",
+      "id": "Sandal Jepit",
+      "emoji": "🩴"
+    },
+    {
+      "en": "Snorkel",
+      "id": "Snorkel",
+      "emoji": "🤿"
+    },
+    {
+      "en": "Sunscreen",
+      "id": "Tabir Surya",
+      "emoji": "🧴"
+    },
+    {
+      "en": "Surfboard",
+      "id": "Papan Selancar",
+      "emoji": "🏄"
+    },
+    {
+      "en": "Sandcastle",
+      "id": "Istana Pasir",
+      "emoji": "🏰"
+    },
+    {
+      "en": "Flip Flops Bag",
+      "id": "Tas Pantai",
+      "emoji": "👜",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Cooler Box",
+      "id": "Kotak Pendingin",
+      "emoji": "🧊",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Beach Chair",
+      "id": "Kursi Pantai",
+      "emoji": "🪑",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Bucket and Spade",
+      "id": "Ember dan Sekop Pantai",
+      "emoji": "🪣",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Beach Umbrella Stand",
+      "id": "Tiang Payung Pantai",
+      "emoji": "⛱️",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Sunglasses Beach",
+      "id": "Kacamata Pantai",
+      "emoji": "🕶️",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Beach Towel",
+      "id": "Handuk Pantai",
+      "emoji": "🏖️",
+      "gambar": "",
+      "audio": ""
+    }
   ]
 }

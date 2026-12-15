@@ -5,13 +5,94 @@
   "warnaTema": "#C2185B",
   "urutan": 55,
   "kata": [
-    { "en": "Kebaya", "id": "Kebaya", "emoji": "👘" },
-    { "en": "Batik", "id": "Batik", "emoji": "🎨" },
-    { "en": "Sarong", "id": "Sarung", "emoji": "🧵" },
-    { "en": "Blangkon", "id": "Blangkon", "emoji": "🎩" },
-    { "en": "Peci", "id": "Peci", "emoji": "🧢" },
-    { "en": "Ulos", "id": "Ulos", "emoji": "🧣" },
-    { "en": "Songket", "id": "Songket", "emoji": "🪢" },
-    { "en": "Baju Bodo", "id": "Baju Bodo", "emoji": "👗" }
+    {
+      "en": "Kebaya",
+      "id": "Kebaya",
+      "emoji": "👘"
+    },
+    {
+      "en": "Batik",
+      "id": "Batik",
+      "emoji": "🎨"
+    },
+    {
+      "en": "Sarong",
+      "id": "Sarung",
+      "emoji": "🧵"
+    },
+    {
+      "en": "Blangkon",
+      "id": "Blangkon",
+      "emoji": "🎩"
+    },
+    {
+      "en": "Peci",
+      "id": "Peci",
+      "emoji": "🧢"
+    },
+    {
+      "en": "Ulos",
+      "id": "Ulos",
+      "emoji": "🧣"
+    },
+    {
+      "en": "Songket",
+      "id": "Songket",
+      "emoji": "🪢"
+    },
+    {
+      "en": "Baju Bodo",
+      "id": "Baju Bodo",
+      "emoji": "👗"
+    },
+    {
+      "en": "Kain Poleng",
+      "id": "Kain Poleng",
+      "emoji": "🏵️",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Selendang",
+      "id": "Selendang",
+      "emoji": "🧣",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Traditional Headdress",
+      "id": "Mahkota Adat",
+      "emoji": "👑",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Kris",
+      "id": "Keris",
+      "emoji": "🗡️",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Keris Sheath",
+      "id": "Sarung Keris",
+      "emoji": "🗡️",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Traditional Sash",
+      "id": "Sabuk Adat",
+      "emoji": "🎗️",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Woven Fan",
+      "id": "Kipas Anyaman",
+      "emoji": "🪭",
+      "gambar": "",
+      "audio": ""
+    }
   ]
 }

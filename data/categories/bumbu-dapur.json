@@ -94,6 +94,27 @@
       "en": "Vanilla",
       "id": "Vanili",
       "emoji": "🌿"
+    },
+    {
+      "en": "Chili",
+      "id": "Cabai",
+      "emoji": "🌶️",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Garlic",
+      "id": "Bawang Putih",
+      "emoji": "🧄",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Onion",
+      "id": "Bawang Merah",
+      "emoji": "🧅",
+      "gambar": "",
+      "audio": ""
     }
   ]
 }

@@ -119,6 +119,20 @@
       "en": "Stork",
       "id": "Burung Bangau",
       "emoji": "🦩"
+    },
+    {
+      "en": "Owl",
+      "id": "Burung Hantu",
+      "emoji": "🦉",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Duck",
+      "id": "Bebek",
+      "emoji": "🦆",
+      "gambar": "",
+      "audio": ""
     }
   ]
 }

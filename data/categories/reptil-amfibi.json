@@ -74,6 +74,34 @@
       "en": "Python",
       "id": "Ular Piton",
       "emoji": "🐍"
+    },
+    {
+      "en": "Ular",
+      "id": "Ular",
+      "emoji": "🐍",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Frog Pond",
+      "id": "Katak Kolam",
+      "emoji": "🐸",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Newt",
+      "id": "Kadal Air",
+      "emoji": "🦎",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Sea Turtle",
+      "id": "Penyu",
+      "emoji": "🐢",
+      "gambar": "",
+      "audio": ""
     }
   ]
 }

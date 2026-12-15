@@ -5,12 +5,82 @@
   "warnaTema": "#E85D75",
   "urutan": 15,
   "kata": [
-    { "en": "Monday",     "id": "Senin",   "emoji": "🟥" },
-    { "en": "Tuesday",    "id": "Selasa",  "emoji": "🟧" },
-    { "en": "Wednesday",  "id": "Rabu",    "emoji": "🟨" },
-    { "en": "Thursday",   "id": "Kamis",   "emoji": "🟩" },
-    { "en": "Friday",     "id": "Jumat",   "emoji": "🟦" },
-    { "en": "Saturday",   "id": "Sabtu",   "emoji": "🟪" },
-    { "en": "Sunday",     "id": "Minggu",  "emoji": "☀️" }
+    {
+      "en": "Monday",
+      "id": "Senin",
+      "emoji": "🟥"
+    },
+    {
+      "en": "Tuesday",
+      "id": "Selasa",
+      "emoji": "🟧"
+    },
+    {
+      "en": "Wednesday",
+      "id": "Rabu",
+      "emoji": "🟨"
+    },
+    {
+      "en": "Thursday",
+      "id": "Kamis",
+      "emoji": "🟩"
+    },
+    {
+      "en": "Friday",
+      "id": "Jumat",
+      "emoji": "🟦"
+    },
+    {
+      "en": "Saturday",
+      "id": "Sabtu",
+      "emoji": "🟪"
+    },
+    {
+      "en": "Sunday",
+      "id": "Minggu",
+      "emoji": "☀️"
+    },
+    {
+      "en": "Weekend",
+      "id": "Akhir Pekan",
+      "emoji": "🎉",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Weekday",
+      "id": "Hari Kerja",
+      "emoji": "💼",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Public Holiday",
+      "id": "Hari Libur",
+      "emoji": "🏖️",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "School Day",
+      "id": "Hari Sekolah",
+      "emoji": "🎒",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Independence Day",
+      "id": "Hari Kemerdekaan",
+      "emoji": "🎌",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "National Holiday",
+      "id": "Hari Nasional",
+      "emoji": "🏛️",
+      "gambar": "",
+      "audio": ""
+    }
   ]
 }

@@ -44,6 +44,55 @@
       "en": "Trailer Truck",
       "id": "Truk Trailer",
       "emoji": "🚛"
+    },
+    {
+      "en": "Bulldozer",
+      "id": "Buldoser",
+      "emoji": "🚜",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Tanker Truck",
+      "id": "Truk Tangki Minyak",
+      "emoji": "🛢️",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Fire Engine",
+      "id": "Truk Pemadam",
+      "emoji": "🚒",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Container Truck",
+      "id": "Truk Kontainer",
+      "emoji": "🚛",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Log Truck",
+      "id": "Truk Kayu Gelondongan",
+      "emoji": "🪵",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Grain Truck",
+      "id": "Truk Angkut Gandum",
+      "emoji": "🌾",
+      "gambar": "",
+      "audio": ""
+    },
+    {
+      "en": "Mining Truck",
+      "id": "Truk Tambang",
+      "emoji": "⛏️",
+      "gambar": "",
+      "audio": ""
     }
   ]
 }
